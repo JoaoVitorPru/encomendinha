@@ -23,13 +23,13 @@ Análise feita em 11/12/2026 a partir do Instagram @encomendinha.app, do site en
 
 ### 1. Instagram — voltar à ativa
 - Cadência: 3 posts por semana (2 carrosséis de dor/solução + 1 reel demonstrando o fluxo em 30s)
-- Temas: "cliente desistiu depois que você comprou o ingrediente?", bastidores do desenvolvimento, antes/depois (caderno x agenda do app), depoimento da primeira cliente real
+- Temas: "cliente desistiu depois que você comprou o ingrediente?", bastidores do desenvolvimento, antes/depois (caderno x agenda do app), depoimento da primeira cliente, quando houver uma real
 - Destaques: Como funciona, Preço, Loja de exemplo, Dúvidas
 - Stories semanais com enquete para confeiteiras (dor do dia a dia)
 - Prospecção cruzada: as confeitarias da lista de sites (Doce Encanto, Infinity) são prospectos naturais do Encomendinha também
 
 ### 2. Site
-- Adicionar prova social assim que houver autorização da cliente real (depoimento + foto)
+- Adicionar prova social assim que houver a primeira cliente real e autorização dela (depoimento + foto) — hoje ainda não há cliente real; a loja /doce-lu é de exemplo, do próprio dono
 - Vídeo curto de demonstração na página inicial
 - Página de comparação "WhatsApp x Encomendinha" e conteúdo SEO ("como organizar encomendas de bolo", "quanto cobrar de sinal")
 - Captura de WhatsApp/e-mail de visitantes que não assinam (lista para remarketing)
